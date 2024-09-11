@@ -1,3 +1,5 @@
-### Welcome to the DAO-docs wiki!
+### Welcome to "The Ape's Guide to GitHub"!
 
-John plans to turn this into "The Ape's Guide to GitHub" as more of our work moves into the light of public documentation.
+Firstly, you can [set up an account](https://github.com/signup) in just a few clicks. This lets you interact with anything we make! 🤝 It really is that simple.
+
+Nest, let's download [GitHub desktop](https://desktop.github.com/download/).
